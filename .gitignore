@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+opensky.db
+flights.db
+credentials.json
+
+*.db-shm
+*.db-wal
